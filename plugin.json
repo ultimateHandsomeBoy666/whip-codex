@@ -1,0 +1,11 @@
+{
+  "name": "whip-codex",
+  "displayName": "Whip Codex",
+  "version": "1.5.1",
+  "description": "Whip Codex from Antigravity: AGY acts as lightweight Tech Lead (goals, guardrails, acceptance & spot-check review) to save tokens while Codex handles exploration, coding, and tests—reusing a threadId or hot-opening a new Desktop thread via codex:// + queue with dispatch-time kqueue capture and fast rollout sync.",
+  "suggestedPrompts": [
+    "启动 whip-codex 模式：先给出修改方案，再自动派发给 Codex 执行并严格审查验收",
+    "用 whip-codex 驱动 Codex 线程 <thread_id> 执行这个需求，完成后检查代码可读性并迭代优化",
+    "用 whip-codex 新建一个 Codex 线程排查并修复当前项目问题，验收通过后汇报给我"
+  ]
+}
